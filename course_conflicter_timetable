@@ -210,7 +210,7 @@
       const slot = slots.find(s => !used.has(s)) || "No Slot Available";
       colorMap[course] = slot;
 
-      steps.push(🎯 Course: ${course}\n→ Conflicts with: ${[...graph[course]].join(', ')}\n→ Used Slots: ${[...used].join(', ') || 'None'}\n→ Assigned: ${slot});
+      steps.push("🎯 Course: ${course}\n→ Conflicts with: ${[...graph[course]].join(', ')}\n→ Used Slots: ${[...used].join(', ') || 'None'}\n→ Assigned: ${slot}");
     }
 
     showAlgorithmSteps(steps);
@@ -220,7 +220,7 @@
 
   function showAlgorithmSteps(steps) {
     const output = document.getElementById('algorithmOutput');
-    output.innerHTML = <h3>🧠 Graph Colouring Steps (Greedy Algorithm)</h3><pre>${steps.join('\n\n')}</pre>;
+    output.innerHTML = "<h3>🧠 Graph Colouring Steps (Greedy Algorithm)</h3><pre>${steps.join('\n\n')}</pre>";
   }
 
   function showTimetable(colorMap) {
